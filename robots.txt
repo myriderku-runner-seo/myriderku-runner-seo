@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://myriderku-runner-seo.netlify.app/sitemap.xml

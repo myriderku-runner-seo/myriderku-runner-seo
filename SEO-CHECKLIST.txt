@@ -1,0 +1,23 @@
+MYRIDERKU RUNNER SEO V2
+=======================
+
+Pakej ini disediakan untuk domain Netlify sementara:
+https://myriderku-runner-seo.netlify.app
+
+Perubahan:
+- Tajuk dan meta description unik untuk setiap halaman.
+- Canonical URL.
+- Robots meta.
+- Open Graph URL/locale.
+- Schema.org Service.
+- sitemap.xml.
+- robots.txt dengan rujukan sitemap.
+
+PENTING:
+1. Ini belum menjamin kedudukan nombor satu Google.
+2. Liputan perkhidmatan mesti disahkan sebelum mendakwa kawasan lain.
+3. Selepas upload dan deploy, daftarkan domain Netlify dalam Google Search Console.
+4. Hantar sitemap.xml melalui Search Console.
+5. Jika domain berubah pada masa depan, kemas kini canonical, sitemap dan robots.txt.
+6. Jangan sambungkan atau ubah myriderku.com / DNS utama tanpa keputusan berasingan.
+7. Jangan anggap sitemap dihantar bermakna semua halaman sudah diindeks.
